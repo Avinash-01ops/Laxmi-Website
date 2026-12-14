@@ -7,7 +7,7 @@ var CONTACTS = [
 
 function photoSet(folder, prefix, count) {
   var out = [];
-  for (var i = 1; i <= count; i++) out.push('images/collections/' + folder + '/' + prefix + (i < 10 ? '0' : '') + i + '.jpg');
+  for (var i = 1; i <= count; i++) out.push('images/collections/' + folder + '/' + prefix + (i < 10 ? '0' : '') + i + '.webp');
   return out;
 }
 
@@ -30,11 +30,11 @@ function arrange(set, first, last) {
 /* The five current veneer collections. Cover images are used on the product cards.
    The first eight photos of each gallery are curated for a varied, premium preview. */
 var COLLECTIONS = {
-  natural: { t: 'Natural grains', cover: 'images/collections/natural-grains/natural-grains-cover.jpg', imgs: arrange(photoSet('natural-grains', 'natural-grains-', 31), [1, 12, 30, 15, 29, 23, 4, 31]) },
-  fusion: { t: 'Fusion Grain', cover: 'images/collections/fusion-grain/fusion-grain-cover.jpg', imgs: arrange(photoSet('fusion-grain', 'fusion-grain-', 27), [1, 5, 13, 10, 17, 24, 14, 21], [2, 26]) },
-  embossx: { t: 'EmbossX', cover: 'images/collections/embossx/embossx-cover.jpg', imgs: arrange(photoSet('embossx', 'embossx-', 43), [1, 18, 8, 9, 23, 14, 31, 36]) },
-  cncora: { t: 'Cncora', cover: 'images/collections/cncora/cncora-cover.jpg', imgs: photoSet('cncora', 'cncora-', 33) },
-  uv: { t: 'Uv Luxe', cover: 'images/collections/uv-luxe/uv-luxe-cover.jpg', imgs: photoSet('uv-luxe', 'uv-luxe-', 62) }
+  natural: { t: 'Natural grains', cover: 'images/collections/natural-grains/natural-grains-cover.webp', imgs: arrange(photoSet('natural-grains', 'natural-grains-', 31), [1, 12, 30, 15, 29, 23, 4, 31]) },
+  fusion: { t: 'Fusion Grain', cover: 'images/collections/fusion-grain/fusion-grain-cover.webp', imgs: arrange(photoSet('fusion-grain', 'fusion-grain-', 27), [1, 5, 13, 10, 17, 24, 14, 21], [2, 26]) },
+  embossx: { t: 'EmbossX', cover: 'images/collections/embossx/embossx-cover.webp', imgs: arrange(photoSet('embossx', 'embossx-', 43), [1, 18, 8, 9, 23, 14, 31, 36]) },
+  cncora: { t: 'Cncora', cover: 'images/collections/cncora/cncora-cover.webp', imgs: photoSet('cncora', 'cncora-', 33) },
+  uv: { t: 'Uv Luxe', cover: 'images/collections/uv-luxe/uv-luxe-cover.webp', imgs: photoSet('uv-luxe', 'uv-luxe-', 62) }
 };
 
 var PSETS = {
